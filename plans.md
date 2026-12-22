@@ -1,0 +1,3 @@
+- План 1: изучить Git и GitHub
+- План 2: освоить Pull Request и code review
+- План 3: настроить GitHub Actions
